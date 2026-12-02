@@ -1,0 +1,16 @@
+{
+    "name": "lenscope",
+    "version": "2.1.0",
+    "private": true,
+    "description": "Browser security extension: phishing protection and a child safety mode.",
+    "type": "module",
+    "scripts": {
+      "build:rules": "node tools/build-rules.mjs",
+      "test": "node tests/unit.test.mjs && node --test tests/ai-email.test.mjs",
+      "test:e2e": "node tests/e2e.mjs && node tests/e2e-parent.mjs && node tests/e2e-fixes.cjs && node tests/e2e-email.cjs"
+    },
+    "devDependencies": {
+      "playwright": "^1.48.0"
+    }
+  }
+  

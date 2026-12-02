@@ -1,0 +1,43 @@
+[
+    {
+     "priority": 3,
+     "action": {
+      "type": "allow"
+     },
+     "condition": {
+      "regexFilter": "^https?://([^/]*\\.)?google\\.[a-z.]+(:[0-9]+)?/(search|imgres).*[?&]safe=active(&|#|$)",
+      "resourceTypes": [
+       "main_frame",
+       "sub_frame"
+      ]
+     },
+     "id": 1
+    },
+    {
+     "priority": 2,
+     "action": {
+      "type": "redirect",
+      "redirect": {
+       "transform": {
+        "queryTransform": {
+         "addOrReplaceParams": [
+          {
+           "key": "safe",
+           "value": "active"
+          }
+         ]
+        }
+       }
+      }
+     },
+     "condition": {
+      "regexFilter": "^https?://([^/]*\\.)?google\\.[a-z.]+(:[0-9]+)?/(search|imgres)",
+      "isUrlFilterCaseSensitive": false,
+      "resourceTypes": [
+       "main_frame",
+       "sub_frame"
+      ]
+     },
+     "id": 2
+    },
+   

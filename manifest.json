@@ -1,0 +1,38 @@
+{
+    "manifest_version": 3,
+    "name": "LenScope",
+    "version": "2.1.0",
+    "description": "Real-time phishing and data-breach protection with a Child Safety mode feature.",
+    "minimum_chrome_version": "111",
+  
+    "permissions": [
+      "storage",
+      "unlimitedStorage",
+      "declarativeNetRequest",
+      "webNavigation",
+      "webRequest",
+      "tabs",
+      "alarms",
+      "downloads",
+      "notifications",
+      "contextMenus"
+    ],
+  
+    "host_permissions": [
+      "<all_urls>"
+    ],
+  
+    "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+    },
+  
+    "action": {
+      "default_title": "LenScope",
+      "default_popup": "src/pages/popup/popup.html",
+      "default_icon": {
+        //make an icon and add here....
+      }
+  
+      // Core work for manifest is still to be done.
+    }
+  }

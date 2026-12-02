@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+credentials*.json
+
+# browser-generated and test artifacts
+_metadata/
+.playwright/
+playwright-report/
+test-results/
+coverage/
+
+# packaging, logs, editor and OS files
+*.zip
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
